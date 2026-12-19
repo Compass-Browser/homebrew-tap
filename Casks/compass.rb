@@ -1,6 +1,6 @@
 cask "compass" do
-  version "20261219.0031"
-  sha256 "3bb65ba2a94db2b1dcfa13c53054e050d9ceb252296a859ac2f8f11ebaafad88"
+  version "20261219.1453"
+  sha256 "6ecbc58c0ad65697743a68c9ebdd6cc903542419b44561010ca9ba0eaf051c85"
 
   url "https://github.com/Compass-Browser/Compass/releases/download/v#{version}/Compass-#{version}.dmg"
   name "Compass"
