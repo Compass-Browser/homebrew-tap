@@ -1,6 +1,6 @@
 cask "compass" do
-  version "20261231.0250"
-  sha256 "b8bf06a528817814fe1d189306a0a738a0139ed779196ea12ead9bbab8907aa7"
+  version "20261226.1200"
+  sha256 "929c3eed56110c6ff016540cb6909d91d34f682d96ee97e0b04692d679a7247c"
 
   url "https://github.com/Compass-Browser/Compass/releases/download/v#{version}/Compass-#{version}.dmg"
   name "Compass"
@@ -9,13 +9,17 @@ cask "compass" do
   homepage "https://compassbrowser.org/"
 
   livecheck do
-    url "https://updates.compassbrowser.org/canary.json"
+    url "https://updates.compassbrowser.org/stable.json"
     strategy :json do |json|
       json.dig("mac", "version")
     end
   end
 
   auto_updates true
+  conflicts_with cask: [
+    "compass-browser/tap/compass@beta",
+    "compass-browser/tap/compass@canary",
+  ]
   depends_on macos: :ventura
 
   app "Compass.app"
