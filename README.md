@@ -7,13 +7,6 @@ Arc alternative built on Chromium ([source](https://github.com/Compass-Browser/C
 brew install --cask compass-browser/tap/compass
 ```
 
-or
-
-```sh
-brew tap compass-browser/tap
-brew install --cask compass
-```
-
 That is the stable version. There is a cask for each channel, and only one can
 be installed at a time:
 
